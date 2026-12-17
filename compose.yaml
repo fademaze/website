@@ -7,8 +7,8 @@ services:
     restart: unless-stopped
     ports:
       - "127.0.0.1:8080:80"
-    # volumes:
-    #   - ./public:/var/www/html:ro
+    volumes:
+      - ./public:/var/www/html:ro
     environment:
       DB_HOST: db
       DB_DATABASE: appdb

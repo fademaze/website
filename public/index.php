@@ -28,16 +28,16 @@ include __DIR__ . "/dependencies.php";
 
             <br><br>
 
-            At the moment, I'm experimenting with, and learning Linux,
+            At the moment I'm learning and experimenting with Linux,
             websites and cybersecurity. I've also built Discord bots and
-            hosted Minecraft servers for about 3 to 5 years.
+            hosted Minecraft servers since ~2020.
         </p>
         <hr>
 
         <section id="faq">
             <h3>Frequently Asked Questions</h3>
 
-            <p>No one has asked me questions yet, but I made some just in case ;)</p>
+            <p>No one has asked me questions yet, but I've made some myself in case :)<br><i>Form coming soon...</i></p>
 
             <label for="faq-select">Choose a question:</label>
 
